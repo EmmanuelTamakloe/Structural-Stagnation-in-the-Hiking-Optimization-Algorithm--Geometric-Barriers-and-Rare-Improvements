@@ -1,0 +1,7 @@
+octave: X11 DISPLAY environment variable not set
+octave: disabling GUI features
+GNU Octave 10.3.0
+minimum radian speed = 0, zero modes = 1, theta11 = 0
+seed 20261207 initial 57603.703868038356 final 2.0434941628470405e-26
+seed 20261208 initial 61381.953806062927 final 5.5458497759291924e-26
+seed 20261209 initial 67373.842691885526 final 4.8725990888333301e-26
