@@ -1,0 +1,7 @@
+method,t,runs,runs_with_decrease,median_decrease_events,runs_with_H_decrease,median_H_decrease_events,median_total_rise,median_fixed_selection_attraction_share,minholder_alpha1_share
+HOA-code,200,60,0,0.0,0,0.0,10.791936567438782,0.9652206395297348,1.0
+HOA-code,2000,60,0,0.0,0,0.0,10.794732158831717,0.9652206471836662,1.0
+HOA-paper,200,60,0,0.0,0,0.0,2.000540691839394,0.0,0.0
+HOA-paper,2000,60,0,0.0,0,0.0,5.226150351601646,0.0,0.0
+DE,200,60,60,177.0,57,5.0,3.479038597919952,0.0,0.0
+PSO,200,60,60,2472.5,60,76.0,34.842762622221976,0.0,0.0

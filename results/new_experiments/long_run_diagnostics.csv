@@ -1,0 +1,9 @@
+scenario,t,n,nonleader_linf_median,nonleader_linf_mean,nonleader_linf_total,nonleader_l2_median,nonleader_l2_total,nonleader_total,all_near_linf,inc_count,inc_resolved_count,resolved_runs,resolved_last_10000,exposure,rate_resolved
+centered,2000,30,0.0,0.0,0,0.0,0,870,0,0,0,0,0,0,
+centered,10000,30,0.0,0.0,0,0.0,0,870,0,58,58,25,0,240000,0.00024166666666666667
+centered,30000,30,0.0,0.0,0,0.0,0,870,0,91,91,30,0,840000,0.00010833333333333333
+centered,100000,30,0.0,0.1,3,0.0,0,870,0,125,125,30,4,2940000,4.2517006802721085e-05
+shifted,2000,60,0.0,0.0,0,0.0,0,2340,0,0,0,0,0,0,
+shifted,10000,60,0.0,0.0,0,0.0,0,2340,0,5,5,5,0,480000,1.0416666666666666e-05
+shifted,30000,60,0.0,0.0,0,0.0,0,2340,0,7,7,7,0,1680000,4.166666666666667e-06
+shifted,100000,60,0.0,0.0,0,0.0,0,2340,0,8,8,8,0,5880000,1.360544217687075e-06
